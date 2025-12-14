@@ -1,0 +1,72 @@
+
+        #uploadedImage {
+            max-width: 300px;
+           
+        }
+
+body {
+  background-color: #efe7fe;
+  font-family: 'Segoe UI', sans-serif;
+  text-align: center;
+  padding: 40px;
+  color: #333;
+}
+
+h1 {
+  font-size: 28px;
+  font-weight: bold;
+  color: #6f4ff6;
+  margin-bottom: 30px;
+}
+
+#imageInput {
+  padding: 10px 16px;
+  border: 2px solid #6f4ff6;
+  border-radius: 80px;
+  background-color: #fff;
+  color: #6f4ff6;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+#imageInput::file-selector-button {
+  background-color: #6f4ff6;
+  color: white;
+  border: none;
+  border-radius: 80px;
+  padding: 8px 12px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#preview img {
+  width: 280px;
+  border-radius: 80px;
+  border: 2px solid #ddd;
+  margin-top: 20px;
+  margin-bottom: 30px;
+  object-fit: cover;
+  transition: none;
+}
+
+#label-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: center;
+  margin-top: 20px;
+}
+
+#label-container div {
+  background-color: #ffffff;
+  border: 2px solid #6f4ff6;
+  border-radius: 999px;
+  padding: 10px 20px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+  width: fit-content;
+  min-width: 220px;
+  text-align: center;
+}
+
